@@ -42,6 +42,20 @@ The JSON endpoint is `GET /transactions?investor=INV-B`. For example:
 
 An unknown investor returns HTTP 404.
 
+## Screenshots
+
+### Investor listing
+
+![Investor dropdown listing](https://raw.githubusercontent.com/AbhignaMN/Vestora_Assessment/main/INVESTOR%20LISTING.png)
+
+### INV-B results
+
+![INV-B transaction results](https://raw.githubusercontent.com/AbhignaMN/Vestora_Assessment/main/INV-B%20RESULTS.png)
+
+### INV-D results
+
+![INV-D transaction results](https://raw.githubusercontent.com/AbhignaMN/Vestora_Assessment/main/INV-D%20RESULTS.png)
+
 ## Run the command-line report
 
 ```powershell
